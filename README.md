@@ -3,9 +3,7 @@
 **Name:** Yerketay Zhanserik
 **Group:** SE-2513
 
-
-
-Then open http://localhost:3000 in the browser.
+ http://localhost:3000 in the browser.
 
 ## Project structure
 
@@ -13,10 +11,10 @@ Then open http://localhost:3000 in the browser.
 bmi-calculator/
 ├── server.js        — Express server and routes
 ├── bmi.js           — validation, BMI formula, category
-├── page.js          — HTML page (form + result)
+├── page.js          — HTML page
 └── public/
     ├── style.css    — design
-    ├── script.js    — check in the browser before sending
+    ├── script.js
     └── background.jpg
 ```
 
@@ -72,8 +70,7 @@ Categories:
 
 ## Step 6 — Design
 
-For the style I used a dark navy palette (#141E30 → #35577D) with rounded "pill" inputs and a glass-like card. The background is a dark blue picture, and I put a dark layer over it so the text is readable. The result block glows in the color of the category. The page also works on a phone screen.
-
+For the style I used a dark navy palette #35577D) with rounded "pill" inputs and a glass-like card. The background is a dark blue picture
 ![Step 6](screenshots/step6.png)
 
 Be fun!
