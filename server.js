@@ -6,19 +6,13 @@ const renderPage = require('./page');
 const app = express();
 const PORT = 3000;
 
-// Reads form data and puts it into req.body
 app.use(express.urlencoded({ extended: true }));
-
-// Serves style.css, script.js and the background from the "public" folder
-// (__dirname = folder of this file, so it works from any terminal location)
 app.use(express.static(path.join(__dirname, 'public')));
 
-// GET / - show the form
 app.get('/', (req, res) => {
   res.send(renderPage());
 });
 
-// POST /calculate-bmi - check input, calculate BMI, show result
 app.post('/calculate-bmi', (req, res) => {
   const { weight, height } = req.body;
 
