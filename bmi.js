@@ -1,6 +1,4 @@
-// BMI logic: validation, formula and category.
 
-// Returns an error message, or null if the value is OK
 function validate(value, name) {
   if (value === undefined || value.trim() === '') {
     return 'Please enter your ' + name + '.';
@@ -15,7 +13,7 @@ function validate(value, name) {
   return null;
 }
 
-// BMI = weight (kg) / height² (m). Height comes in cm, so we divide by 100.
+// BMI = weight (kg) / height² (m)
 function calculateBmi(weight, heightCm) {
   const heightM = heightCm / 100;
   return weight / (heightM * heightM);
