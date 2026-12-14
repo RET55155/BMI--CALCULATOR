@@ -1,6 +1,4 @@
-// Builds the HTML page. "result" and "error" are optional.
 
-// Makes user text safe to put inside HTML
 function escape(text) {
   return String(text || '')
     .replace(/&/g, '&amp;')
