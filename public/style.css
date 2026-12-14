@@ -1,4 +1,3 @@
-/* Colors: "Navy Mirage" palette + blue glow from the background */
 :root {
   --navy-dark: #141e30;
   --navy-light: #35577d;
@@ -22,14 +21,12 @@ body {
   box-sizing: border-box;
   font-family: "Segoe UI", Arial, sans-serif;
   color: var(--text);
-  /* dark navy layer on top of the picture so the text is easy to read */
   background:
     linear-gradient(rgba(20, 30, 48, 0.55), rgba(20, 30, 48, 0.85)),
     url("background.jpg") center / cover no-repeat fixed,
     var(--navy-dark);
 }
 
-/* Glass card */
 .card {
   width: 100%;
   max-width: 380px;
@@ -59,7 +56,6 @@ label {
   color: var(--muted);
 }
 
-/* Pill-shaped inputs like in the reference */
 input {
   width: 100%;
   box-sizing: border-box;
@@ -109,7 +105,6 @@ button:active { transform: scale(0.98); }
   border: 1px solid rgba(248, 113, 113, 0.5);
 }
 
-/* Result: glass block, color depends on the category */
 .result {
   margin-top: 24px;
   padding: 20px;
@@ -145,7 +140,6 @@ button:active { transform: scale(0.98); }
 .overweight { --color: var(--overweight); }
 .obese { --color: var(--obese); }
 
-/* Phones */
 @media (max-width: 480px) {
   .card { padding: 24px 18px; }
   h1 { font-size: 15px; letter-spacing: 5px; }
