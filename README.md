@@ -73,4 +73,14 @@ Categories:
 For the style I used a dark navy palette #35577D) with rounded "pill" inputs and a glass-like card. The background is a dark blue picture
 ![Step 6](screenshots/step6.png)
 
+## Summary
+
+This was my first real backend project with Express. Before this I only did frontend, so it was interesting to see what happens after you press the button: the browser sends a POST request, the server reads the data from `req.body`, does the calculation and sends the page back.
+
+The hardest part for me was middleware. At first `req.body` was empty and I didn't understand why, then I found out that I need `express.urlencoded()`. Another problem was that my CSS and background didn't load when I started the server from a different folder. I fixed it with `path.join(__dirname, 'public')`.
+
+I also understood why validation is needed on both sides. The check in the browser is just for the user, but the server must check everything again, because a request can be sent without the form.
+
+In the end I have a small working app with clear routes, and I understand how GET and POST work in Express much better now.
+
 Be fun!
